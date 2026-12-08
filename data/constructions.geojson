@@ -1,0 +1,27 @@
+{
+"type": "FeatureCollection",
+"name": "constructions",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "site_id": "SITE-01", "project_type": "地铁围挡施工", "status": "施工中" }, "geometry": { "type": "Point", "coordinates": [ 113.938963075516057, 22.547508324469714 ] } },
+{ "type": "Feature", "properties": { "site_id": "SITE-02", "project_type": "道路开挖", "status": "计划开工" }, "geometry": { "type": "Point", "coordinates": [ 113.9506826432184, 22.544455885029599 ] } },
+{ "type": "Feature", "properties": { "site_id": "SITE-03", "project_type": "基坑支护", "status": "施工中" }, "geometry": { "type": "Point", "coordinates": [ 113.952830833885187, 22.538344303659461 ] } },
+{ "type": "Feature", "properties": { "site_id": "SITE-04", "project_type": "顶管作业", "status": "计划开工" }, "geometry": { "type": "Point", "coordinates": [ 113.953220876334612, 22.547783687190737 ] } },
+{ "type": "Feature", "properties": { "site_id": "SITE-05", "project_type": "基坑支护", "status": "计划开工" }, "geometry": { "type": "Point", "coordinates": [ 113.951491591280714, 22.546387660717137 ] } },
+{ "type": "Feature", "properties": { "site_id": "SITE-06", "project_type": "顶管作业", "status": "计划开工" }, "geometry": { "type": "Point", "coordinates": [ 113.952484770712843, 22.553461795050445 ] } },
+{ "type": "Feature", "properties": { "site_id": "SITE-07", "project_type": "道路开挖", "status": "施工中" }, "geometry": { "type": "Point", "coordinates": [ 113.943591200464496, 22.549603371983594 ] } },
+{ "type": "Feature", "properties": { "site_id": "SITE-08", "project_type": "地铁围挡施工", "status": "计划开工" }, "geometry": { "type": "Point", "coordinates": [ 113.950361164879595, 22.541828834426344 ] } },
+{ "type": "Feature", "properties": { "site_id": "SITE-09", "project_type": "地铁围挡施工", "status": "施工中" }, "geometry": { "type": "Point", "coordinates": [ 113.95416686442131, 22.540570331311859 ] } },
+{ "type": "Feature", "properties": { "site_id": "SITE-10", "project_type": "基坑支护", "status": "施工中" }, "geometry": { "type": "Point", "coordinates": [ 113.946623399287446, 22.534358299150028 ] } },
+{ "type": "Feature", "properties": { "site_id": "SITE-11", "project_type": "基坑支护", "status": "计划开工" }, "geometry": { "type": "Point", "coordinates": [ 113.939534699327297, 22.550180046918573 ] } },
+{ "type": "Feature", "properties": { "site_id": "SITE-12", "project_type": "道路开挖", "status": "施工中" }, "geometry": { "type": "Point", "coordinates": [ 113.943098501875255, 22.540562970331017 ] } },
+{ "type": "Feature", "properties": { "site_id": "SITE-13", "project_type": "顶管作业", "status": "施工中" }, "geometry": { "type": "Point", "coordinates": [ 113.939956356485695, 22.54266304197256 ] } },
+{ "type": "Feature", "properties": { "site_id": "SITE-14", "project_type": "基坑支护", "status": "施工中" }, "geometry": { "type": "Point", "coordinates": [ 113.951639068931158, 22.551352927013671 ] } },
+{ "type": "Feature", "properties": { "site_id": "SITE-15", "project_type": "道路开挖", "status": "计划开工" }, "geometry": { "type": "Point", "coordinates": [ 113.936286354979345, 22.544454844734087 ] } },
+{ "type": "Feature", "properties": { "site_id": "SITE-16", "project_type": "地铁围挡施工", "status": "施工中" }, "geometry": { "type": "Point", "coordinates": [ 113.944574307368512, 22.545304576798944 ] } },
+{ "type": "Feature", "properties": { "site_id": "SITE-17", "project_type": "基坑支护", "status": "施工中" }, "geometry": { "type": "Point", "coordinates": [ 113.944156993761965, 22.540661178385367 ] } },
+{ "type": "Feature", "properties": { "site_id": "SITE-18", "project_type": "基坑支护", "status": "计划开工" }, "geometry": { "type": "Point", "coordinates": [ 113.944670453895043, 22.544609420039166 ] } },
+{ "type": "Feature", "properties": { "site_id": "SITE-19", "project_type": "地铁围挡施工", "status": "施工中" }, "geometry": { "type": "Point", "coordinates": [ 113.945277767746134, 22.54224387532161 ] } },
+{ "type": "Feature", "properties": { "site_id": "SITE-20", "project_type": "道路开挖", "status": "施工中" }, "geometry": { "type": "Point", "coordinates": [ 113.951889869031731, 22.548133336454523 ] } }
+]
+}
